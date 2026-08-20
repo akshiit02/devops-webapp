@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Automation Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>DevOps Automation Lab</h1>
+    <p>
+      This site demonstrates Continuous Integration, Continuous Deployment,
+      ChatOps notifications, and cloud-based hosting using GitHub Actions,
+      Slack, and Netlify.
+    </p>
+    <button onclick="runDeployment()">Run Deployment</button>
+    <p id="status"></p>
+  </div>
+  <script>
+    function runDeployment() {
+      document.getElementById('status').innerText = 'Build and Deployment Successful!';
+    }
+  </script>
+</body>
+</html>
